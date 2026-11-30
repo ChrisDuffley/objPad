@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
-"POT-Creation-Date: 2026-11-27 20:42+0000\n"
-"PO-Revision-Date: 2026-11-27 20:45\n"
+"POT-Creation-Date: 2026-11-30 00:10+0000\n"
+"PO-Revision-Date: 2026-11-30 00:12\n"
 "Last-Translator: \n"
 "Language-Team: Turkish\n"
 "Language: tr_TR\n"
@@ -80,6 +80,6 @@ msgstr "Dolaşım ve daha fazlasını içeren çeşitli NVDA nesne komutlarını
 #. Brief changelog for this version
 #. Translators: what's new content for the add-on version to be shown in the add-on store
 #: buildVars.py:29
-msgid "* Added \"Navigation Modes to Cycle Through\" setting to ObjPad settings to choose which modes Control+NVDA+Tab cycles through. Normal mode is always included."
-msgstr "* Nesne Dolaşımı ayarlarına, Control+NVDA+Sekme tuş kombinasyonunun hangi modlar arasında geçiş yapacağını seçme olanağı sağlayan \"Geçiş Yapılacak Dolaşım Modları\" ayarı eklendi. Normal mod her zaman dahildir."
+msgid "* NVDA 2026.3.2 or later is required."
+msgstr ""
 
