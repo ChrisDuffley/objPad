@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
-"POT-Creation-Date: 2026-11-02 00:11+0000\n"
-"PO-Revision-Date: 2026-11-08 11:28\n"
+"POT-Creation-Date: 2026-11-30 00:10+0000\n"
+"PO-Revision-Date: 2026-12-06 12:14\n"
 "Last-Translator: \n"
 "Language-Team: Ukrainian\n"
 "Language: uk_UA\n"
@@ -17,48 +17,69 @@ msgstr ""
 "X-Crowdin-File: objPad.pot\n"
 "X-Crowdin-File-ID: 356\n"
 
-#. Translators: This is the label for the ObjPad settings panel.
-#. Add-on summary/title, usually the user visible name of the add-on
-#. Translators: Summary/title for this add-on
-#. to be shown on installation and add-on information found in add-on store
-#: addon\globalPlugins\objPad.py:44 buildVars.py:21
-msgid "ObjPad"
-msgstr "ObjPad"
-
-#. Translators: input help mode message for ObjPad toggle command.
-#: addon\globalPlugins\objPad.py:85
-msgid "Toggles ObjPad mode between normal, object nav, browse mode elements, and scan modes"
-msgstr "Toggles ObjPad mode between normal, object nav, browse mode elements, and scan modes"
+#. Translators: one of the object arrow modes.
+#: addon\globalPlugins\objPad.py:45
+msgid "Normal mode"
+msgstr "Звичайний режим"
 
 #. Translators: one of the object arrow modes.
-#: addon\globalPlugins\objPad.py:93
+#: addon\globalPlugins\objPad.py:47
 msgid "Object nav mode"
 msgstr "Режим об’єктної навігації"
 
 #. Translators: one of the object arrow modes.
-#: addon\globalPlugins\objPad.py:97
+#: addon\globalPlugins\objPad.py:49
 msgid "Browse mode"
 msgstr "Режим огляду"
 
 #. Translators: one of the object arrow modes.
-#: addon\globalPlugins\objPad.py:101
+#: addon\globalPlugins\objPad.py:51
 msgid "Scan mode"
 msgstr "Режим сканування"
 
-#. Translators: one of the object arrow modes.
-#: addon\globalPlugins\objPad.py:105
-msgid "Normal mode"
-msgstr "Звичайний режим"
+#. Translators: This is the label for the ObjPad settings panel.
+#. Add-on summary/title, usually the user visible name of the add-on
+#. Translators: Summary/title for this add-on
+#. to be shown on installation and add-on information found in add-on store
+#: addon\globalPlugins\objPad.py:75 buildVars.py:21
+msgid "ObjPad"
+msgstr "ObjPad"
+
+#. Translators: label for the list of ObjPad modes to switch between in ObjPad settings.
+#: addon\globalPlugins\objPad.py:82
+msgid "&Navigation Modes to Cycle Through"
+msgstr "&Режими навігації для циклічного перемикання"
+
+#: addon\globalPlugins\objPad.py:112
+msgid "At least one ObjPad mode must be selected in order to switch from normal mode to another mode."
+msgstr "Щоб перейти зі звичайного режиму до іншого, потрібно вибрати принаймні один режим ObjPad."
+
+#. Translators: title of the warning shown when all ObjPad modes are unchecked
+#. in ObjPad settings.
+#: addon\globalPlugins\objPad.py:124
+msgid "Warning"
+msgstr "Попередження"
+
+#. Translators: Same as the label for the list of ObjPad modes in ObjPad settings,
+#. but without keyboard accelerator (& character).
+#: addon\globalPlugins\objPad.py:137
+msgid "Navigation Modes to Cycle Through"
+msgstr "Режими навігації для циклічного перемикання"
+
+#. Translators: input help mode message for ObjPad toggle command.
+#: addon\globalPlugins\objPad.py:170
+msgid "Switches between normal mode and ObjPad modes selected in ObjPad settings"
+msgstr "Перемикає між звичайним режимом і режимами ObjPad, вибраними в налаштуваннях ObjPad"
 
 #. Add-on description
 #. Translators: Long description to be shown for this add-on on add-on information from add-on store
 #: buildVars.py:24
 msgid "Perform various NVDA object commands by pressing a single key, including navigation and more."
-msgstr "Perform various NVDA object commands by pressing a single key, including navigation and more."
+msgstr "Виконуйте різні команди NVDA для роботи з об’єктами одним натисканням клавіші, зокрема для навігації та інших дій."
 
 #. Brief changelog for this version
 #. Translators: what's new content for the add-on version to be shown in the add-on store
 #: buildVars.py:29
-msgid "* NVDA 2026.3 or later is required."
-msgstr ""
+msgid "* NVDA 2026.3.2 or later is required."
+msgstr "* Потребує NVDA 2026.3.2 або новішої."
 
