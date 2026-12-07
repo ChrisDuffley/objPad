@@ -6,7 +6,7 @@ Tek bir tuşa basarak çeşitli NVDA nesne komutlarını gerçekleştirin; bunla
 
 ## Komutlar
 
-* Control+NVDA+Sekme: Nesne Dolaşımı ayarlarında seçilen Dolaşım modları arasında geçiş yapar (ayrıntılar için aşağıya bakın).
+* Control+NVDA+Sekme: Nesne Dolaşımı ayarlarında seçilen Dolaşım kipleri arasında geçiş yapar (ayrıntılar için aşağıya bakın).
 
 ## Ok tuşu kipleri
 
@@ -14,8 +14,8 @@ Bu eklenti, ok tuşlarını dört farklı yolla kullanabilmeye imkan verir:
 
 * Klasik (veya normal kip): imleci hareket ettirmek için ok tuşlarını kullanın.
 * Nesne Dolaşımı: Sonraki/önceki/üst/ilk alt nesneye gitmek için ok tuşlarını kullanın.
-* Tarama Kipi: Tarama Kipi öğeleri (web dahil) arasında geçiş yapmak ve öğeler arasında gezinmek için ok tuşlarını kullanın.
-* Tarama kipi: Hiyerarşiden bağımsız olarak ekrandaki nesneler arasında dolaşmak için ok tuşlarını kullanın.
+* Tarama Kipi: Tarama Kipi öğeleri (web dahil) arasında geçiş yapmak ve öğeler arasında dolaşmak için ok tuşlarını kullanın.
+* Tara kipi: Hiyerarşiden bağımsız olarak ekrandaki nesneler arasında dolaşmak için ok tuşlarını kullanın.
 
 Ok tuşları nesne dolaşımına ayarlandığında aşağıdaki komutlar kullanılabilir:
 
@@ -33,7 +33,7 @@ Tarama Kipi etkin olduğunda (öğeler varsayılan olarak (nesneye/tüm öğeler
 * Aşağı ok: sonraki öğe türü.
 * Aralık veya ENTER: etkinleştirin.
 
-Tarama modu aktifken:
+Tara kipi aktifken:
 
 * Aşağı ok: sonraki nesne veya sonraki satır.
 * Yukarı ok: önceki nesne veya önceki satır.
@@ -47,8 +47,8 @@ Tarama modu aktifken:
 
 Nesne Dolaşımı ayarları (NVDA ayarları ekranının bir parçası) aşağıdaki ayarları içerir:
 
-* Geçiş Yapılacak Dolaşım Modları: Control+NVDA+Sekme tuş kombinasyonunun hangi modlar arasında geçiş yapacağını seçer (nesne dolaşım, göz atma modu, tarama modu). Normal mod her zaman dahildir. Tüm modlar varsayılan olarak seçilidir. En az bir modun seçili kalması gerekir; sonuncusunun işaretini kaldırırsanız, Nesne Dolaşımı sizi uyarır ve işaretli kalmasını sağlar.
-* Göz atma modu dolaşım öğeleri: Göz atma modunun hangi öğeler arasında geçiş yapacağını seçin. Nesne Dolaşımı bu ayarı yalnızca dokunmatik ekranı olmayan bilgisayarlarda ve NVDA'nın taşınabilir sürümlerinde gösterir; aksi takdirde, bu ayar NVDA'nın kendi Tarama Kipi ayarlarında bulunur.
+* Geçiş Yapılacak Dolaşım Kipleri: Control+NVDA+Sekme tuş kombinasyonunun hangi kipler arasında geçiş yapacağını seçer (nesne dolaşım, Tarama Kipi, tara Kipi). Normal Kip her zaman dahildir. Tüm kipler varsayılan olarak seçilidir. En az bir kipin seçili kalması gerekir; sonuncusunun işaretini kaldırırsanız, Nesne Dolaşımı sizi uyarır ve işaretli kalmasını sağlar.
+* Tarama Kipi dolaşım öğeleri: Tarama Kipinin hangi öğeler arasında geçiş yapacağını seçin. Nesne Dolaşımı bu ayarı yalnızca dokunmatik ekranı olmayan bilgisayarlarda ve NVDA'nın taşınabilir sürümlerinde gösterir; aksi takdirde, bu ayar NVDA'nın kendi Tarama Kipi ayarlarında bulunur.
 
 Her eklenti sürümü arasında yapılan değişikliklerin listesi için [eklenti sürümlerine ait Sürüm Geçmişi][1] belgesine bakın.
 
