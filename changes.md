@@ -4,7 +4,7 @@ This page lists the complete changelog for ObjPad add-on releases.
 
 ## Version 27.01
 
-* NVDA 2026.3.2 or later is required.
+* NVDA 2026.3.3 or later is required.
 
 ## Version 26.12
 
