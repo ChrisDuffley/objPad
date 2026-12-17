@@ -9,22 +9,23 @@
 # Parts of source code are enhanced implementations of NVDA Core commands (copyright NV Access).
 
 import builtins
-import globalPluginHandler
-import ui
-from globalCommands import commands, SCRCAT_OBJECTNAVIGATION
-import browseMode
-import touchHandler
-import api
-import textInfos
-import speech
-import controlTypes
 import enum
-import gui
-import wx
-from scriptHandler import script
-import config
-import inputCore
+
 import addonHandler
+import api
+import browseMode
+import config
+import controlTypes
+import globalPluginHandler
+import gui
+import inputCore
+import speech
+import textInfos
+import touchHandler
+import ui
+import wx
+from globalCommands import SCRCAT_OBJECTNAVIGATION, commands
+from scriptHandler import script
 
 # Some add-on messages are exact copies of NVDA Core (call the built-in gettext function).
 # Pyright: ignore attribute access issue (builtins._ points to Gettext function in NVDA Core).
