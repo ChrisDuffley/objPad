@@ -63,8 +63,6 @@ confspec = {
 if "objPad" not in config.conf.spec:
 	config.configSections.registerSection("objPad", confspec, isBaseOnly=True)
 
-
-
 def getEnabledObjPadModes() -> set[ObjPadMode]:
 	enabledModeNames = set(config.conf["objPad"]["modes"])
 	return {mode for mode in CONFIGURABLE_OBJPAD_MODES if mode.name in enabledModeNames}
