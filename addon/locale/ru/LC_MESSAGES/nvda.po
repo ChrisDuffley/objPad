@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
-"POT-Creation-Date: 2026-12-14 18:39+0000\n"
-"PO-Revision-Date: 2026-12-14 18:42\n"
+"POT-Creation-Date: 2026-12-21 00:09+0000\n"
+"PO-Revision-Date: 2026-12-21 00:12\n"
 "Last-Translator: \n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
@@ -18,22 +18,22 @@ msgstr ""
 "X-Crowdin-File-ID: 356\n"
 
 #. Translators: one of the object arrow modes.
-#: addon\globalPlugins\objPad.py:45
+#: addon\globalPlugins\objPad.py:46
 msgid "Normal mode"
 msgstr "Нормальный режим"
 
 #. Translators: one of the object arrow modes.
-#: addon\globalPlugins\objPad.py:47
+#: addon\globalPlugins\objPad.py:48
 msgid "Object nav mode"
 msgstr "Режим объектной навигации"
 
 #. Translators: one of the object arrow modes.
-#: addon\globalPlugins\objPad.py:49
+#: addon\globalPlugins\objPad.py:50
 msgid "Browse mode"
 msgstr "Режим обзора"
 
 #. Translators: one of the object arrow modes.
-#: addon\globalPlugins\objPad.py:51
+#: addon\globalPlugins\objPad.py:52
 msgid "Scan mode"
 msgstr "Режим сканирования"
 
@@ -41,33 +41,33 @@ msgstr "Режим сканирования"
 #. Add-on summary/title, usually the user visible name of the add-on
 #. Translators: Summary/title for this add-on
 #. to be shown on installation and add-on information found in add-on store
-#: addon\globalPlugins\objPad.py:75 buildVars.py:21
+#: addon\globalPlugins\objPad.py:74 buildVars.py:21
 msgid "ObjPad"
 msgstr "ObjPad"
 
 #. Translators: label for the list of ObjPad modes to switch between in ObjPad settings.
-#: addon\globalPlugins\objPad.py:82
+#: addon\globalPlugins\objPad.py:81
 msgid "&Navigation Modes to Cycle Through"
 msgstr "Режимы &навигации для переключения"
 
-#: addon\globalPlugins\objPad.py:112
+#: addon\globalPlugins\objPad.py:111
 msgid "At least one ObjPad mode must be selected in order to switch from normal mode to another mode."
 msgstr "Для переключения из обычного режима в другой необходимо выбрать как минимум один режим ObjPad."
 
 #. Translators: title of the warning shown when all ObjPad modes are unchecked
 #. in ObjPad settings.
-#: addon\globalPlugins\objPad.py:124
+#: addon\globalPlugins\objPad.py:123
 msgid "Warning"
 msgstr "Предупреждение"
 
 #. Translators: Same as the label for the list of ObjPad modes in ObjPad settings,
 #. but without keyboard accelerator (& character).
-#: addon\globalPlugins\objPad.py:137
+#: addon\globalPlugins\objPad.py:136
 msgid "Navigation Modes to Cycle Through"
 msgstr "Режимы навигации для переключения"
 
 #. Translators: input help mode message for ObjPad toggle command.
-#: addon\globalPlugins\objPad.py:170
+#: addon\globalPlugins\objPad.py:169
 msgid "Switches between normal mode and ObjPad modes selected in ObjPad settings"
 msgstr "Переключает между обычным режимом и режимом ObjPad, выбранным в настройках ObjPad"
 
@@ -81,5 +81,5 @@ msgstr "Выполняет различные команды для работы
 #. Translators: what's new content for the add-on version to be shown in the add-on store
 #: buildVars.py:29
 msgid "* NVDA 2026.3.3 or later is required."
-msgstr ""
+msgstr "* Требуется NVDA 2026.3.3 или новее."
 
